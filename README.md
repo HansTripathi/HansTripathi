@@ -15,7 +15,7 @@
  
 ### 👨‍💻 About me
  
-I'm a senior full-stack .NET developer with *14 of experience building enterprise web
+I'm a senior full-stack .NET developer with 14 of experience building enterprise web
 platforms. I work across the whole stack: SQL Server databases and reporting, ASP.NET Core APIs,
 Optimizely and Sitecore CMS solutions, and React front ends on Azure.
  
