@@ -1,7 +1,4 @@
-<!-- Profile README for github.com/HansTripathi
-     Lives in the PUBLIC repo named exactly "HansTripathi".
-     Replace the 3 placeholders marked TODO before committing. -->
- 
+
 <h1 align="center">Hi, I'm Hans Tripathi 👋</h1>
  
 <p align="center">
@@ -9,8 +6,8 @@
 </p>
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/TODO-your-linkedin"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?logo=linkedin&logoColor=white"></a>
-  <a href="mailto:TODO@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-1f4e79?logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/hanskumar-tripathi-86b25144/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?logo=linkedin&logoColor=white"></a>
+  <a href="mailto:hans9025@yahoo.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-1f4e79?logo=gmail&logoColor=white"></a>
   <a href="https://github.com/HansTripathi/accessible-dotnet-sql-portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View%20code-166534?logo=github&logoColor=white"></a>
 </p>
  
@@ -18,7 +15,7 @@
  
 ### 👨‍💻 About me
  
-I'm a senior full-stack .NET developer with **TODO years** of experience building enterprise web
+I'm a senior full-stack .NET developer with *14 of experience building enterprise web
 platforms. I work across the whole stack: SQL Server databases and reporting, ASP.NET Core APIs,
 Optimizely and Sitecore CMS solutions, and React front ends on Azure.
  
